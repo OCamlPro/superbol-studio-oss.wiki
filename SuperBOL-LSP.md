@@ -116,24 +116,24 @@ Add these lines to your neovim configuration:
 
 ```lua
 require("lspconfig.configs").cobol = {
-	default_config = {
-		cmd = {
-			"opam",
-			"exec",
-			"--switch",
-			"superbol-studio",
-			"--",
-			"superbol-free",
-			"lsp",
-			"--force-syntax-diagnostics",
-		},
-		filetypes = { "cobol" },
-		root_dir = function(startpath)
-			return require("lspconfig").util.find_git_ancestor(startpath)
-				or require("lspconfig").util.path.dirname(startpath)
-		end,
-		settings = {},
-	},
+  default_config = {
+    cmd = {
+      "opam",
+      "exec",
+      "--switch",
+      "superbol-studio",
+      "--",
+      "superbol-free",
+      "lsp",
+      "--force-syntax-diagnostics",
+    },
+    filetypes = { "cobol" },
+    root_dir = function(startpath)
+      return require("lspconfig").util.find_git_ancestor(startpath)
+        or require("lspconfig").util.path.dirname(startpath)
+    end,
+    settings = {},
+  },
 }
 
 require("lspconfig").cobol.setup({
