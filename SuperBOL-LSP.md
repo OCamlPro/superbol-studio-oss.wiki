@@ -141,4 +141,6 @@ require("lspconfig").cobol.setup({
   capabilities = my_capabilities, -- should be the same as other lsp
 })
 ```
+## emacs
 
+For the cobol mode in emacs, you can check [this page](https://github.com/OCamlPro/superbol-studio-oss/tree/master/emacs)
