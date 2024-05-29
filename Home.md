@@ -6,4 +6,4 @@ Check this page to use the SuperBOL lsp with your editor: [SuperBOL-LSP](https:/
 
 # Further Improvments
 
-* [MicroFocus Features]
+* [MicroFocus Features](MicroFocus-features)
