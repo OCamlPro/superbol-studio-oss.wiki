@@ -1,5 +1,3 @@
-# SuperBOL studio wiki
-
 Welcome to the superbol-studio-oss wiki!
 
 ## LSP
